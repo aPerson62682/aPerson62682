@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hello! 👋 My name is Christopher Hernandez-Dauplo
+
+🔭 I’m currently working on
+
+- Champlain PetClinic: a full-stack microservices application built using Spring Boot
+- Visual Impact: a web platform that connects media owners with advertisers
 
 <!--
 **aPerson62682/aPerson62682** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
